@@ -1,0 +1,27 @@
+
+# Dobrodošli na SI2014Tim12 wiki!
+
+Ovo je početna stranica projekta **Tima 12** iz predmeta **"Softver inženjering"**, 6. semestar Elektrotehničkog fakulteta u Sarajevu.
+
+***Tema***: Zubarska ordinacija
+
+***Akademska godina***: 2014/2015
+
+
+##Članovi tima:
+ * Pajić Enil
+ * Pejović Luka
+ * Porča Sumejja
+ * Ratković Amer
+ * Šarić Emina
+ * Šemić Haris
+ * Tucak Selma
+ * Valjevčić Elvin
+
+
+
+--------------------------------------------------
+##Dokumenti: 
+**Projektni zadatak 1:** [Transkript interviewa sa naručiocem softvera](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/Transkript%20interviewa%20s%20naru%C4%8Diocem.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Documents/Transkript%20interviewa%20s%20naru%C4%8Diocem.pdf))
+
+--------------------------------------------------
