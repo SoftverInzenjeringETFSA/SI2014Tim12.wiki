@@ -26,4 +26,7 @@ Ovo je početna stranica projekta **Tima 12** iz predmeta **"Softver inženjerin
 
 **Projektni zadatak 2:** [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/Ponuda.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Documents/Ponuda.pdf))
 
+
+**Projektni zadatak 2:** [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/SRS.pdf) ([raw]https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Documents/SRS.pdf))
+
 --------------------------------------------------
