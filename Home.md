@@ -32,6 +32,8 @@ Ovo je početna stranica projekta **Tima 12** iz predmeta **"Softver inženjerin
 
 * [SRS v1.1](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/SRS%20v1.1.pdf) ([raw] (https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Documents/SRS%20v1.1.pdf))
 
-**Projektni zadatak 3:** [Dizajn sistema v1.0]
+**Projektni zadatak 4:** 
+* [Dizajn sistema v1.0]
 (https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Radni%20materijali/UML%20Dizajn/DDS.pdf) ([raw] (https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Radni%20materijali/UML%20Dizajn/DDS.pdf))
+
 --------------------------------------------------
