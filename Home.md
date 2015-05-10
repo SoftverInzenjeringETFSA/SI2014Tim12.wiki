@@ -43,7 +43,7 @@ Ovo je početna stranica projekta **Tima 12** iz predmeta **"Softver inženjerin
     * [v1.2](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/UIS%20v1.2.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Documents/UIS%20v1.2.pdf))
 
 **Uputstvo za razvojno okruženje**
-[uputstvo](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/UputstvoZaRazvojnoOkruzenje.docx)
-([raw](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/UputstvoZaRazvojnoOkruzenje.pdf))
+[uputstvo](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/UputstvoZaRazvojnoOkruzenje.pdf)
+([raw](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Documents/UputstvoZaRazvojnoOkruzenje.pdf))
 
 --------------------------------------------------
