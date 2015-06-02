@@ -46,4 +46,6 @@ Ovo je početna stranica projekta **Tima 12** iz predmeta **"Softver inženjerin
 [uputstvo](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/blob/master/Documents/UputstvoZaRazvojnoOkruzenje.pdf)
 ([raw](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Documents/UputstvoZaRazvojnoOkruzenje.pdf))
 
+**Instalacija sa uputstvom:** [download](https://github.com/SoftverInzenjeringETFSA/SI2014Tim12/raw/master/Instalacija%20s%20uputstvom.zip)
+
 --------------------------------------------------
